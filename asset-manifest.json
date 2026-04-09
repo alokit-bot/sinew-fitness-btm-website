@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sinew-fitness-btm-website/static/css/main.1d3fdd57.css",
+    "main.js": "/sinew-fitness-btm-website/static/js/main.93b76fe3.js",
+    "index.html": "/sinew-fitness-btm-website/index.html",
+    "main.1d3fdd57.css.map": "/sinew-fitness-btm-website/static/css/main.1d3fdd57.css.map",
+    "main.93b76fe3.js.map": "/sinew-fitness-btm-website/static/js/main.93b76fe3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1d3fdd57.css",
+    "static/js/main.93b76fe3.js"
+  ]
+}
